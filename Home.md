@@ -18,6 +18,7 @@ Welcome to the AngularTypeScriptNet wiki!
 ### URLs:
 
 **TypeScript (Descarga Visual Studio 2015):** https://www.microsoft.com/en-us/download/details.aspx?id=48593
+**tsconfig.json (Documentacion):** http://www.typescriptlang.org/docs/handbook/tsconfig-json.html
 
 # Bootstrap 4
 
