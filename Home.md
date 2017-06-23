@@ -11,9 +11,9 @@ Welcome to the AngularTypeScriptNet wiki!
 
  Utilizado en proyectos Grandes. Este lenguge se precompila en un js el cual luego el cual es referenciado en la pagina HTML que lo ocupe.
 
-## Uso
+# Configuracion
 
-En el directorio que es declarado es compilado.
+1. Creacion archivo tsconfig.json
 
 ### URLs:
 
