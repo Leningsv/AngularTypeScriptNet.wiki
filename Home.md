@@ -3,7 +3,7 @@ Welcome to the AngularTypeScriptNet wiki!
 ### Puntos a tratar
  
 1. TypeScript
-2. Bootstrap4
+2. Bootstrap 4
 3. WebApi + Token
 4. AngularJS
 
@@ -18,3 +18,15 @@ En el directorio que es declarado es compilado.
 ### Descargas:
 
 **TypeScript:** https://www.microsoft.com/en-us/download/details.aspx?id=48593
+
+# Bootstrap 4
+
+Framework para desarrollar paginas web. Contiene un listado de CSS y JS que son muy utiles al momento de implementar una **APP Web**.
+
+### Instalacion
+
+Descargar desde el nuget el bootstrap. Ahi se selecciona la 4 vercion.
+
+### Importaciones
+
+Importaciones
