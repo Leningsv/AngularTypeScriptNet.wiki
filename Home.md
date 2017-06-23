@@ -15,9 +15,9 @@ Welcome to the AngularTypeScriptNet wiki!
 
 En el directorio que es declarado es compilado.
 
-### Descargas:
+### URLs:
 
-**TypeScript:** https://www.microsoft.com/en-us/download/details.aspx?id=48593
+**TypeScript (Descarga Visual Studio 2015):** https://www.microsoft.com/en-us/download/details.aspx?id=48593
 
 # Bootstrap 4
 
